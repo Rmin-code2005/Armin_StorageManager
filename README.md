@@ -31,7 +31,7 @@ A powerful Python desktop utility built with Tkinter for automatically organizin
 
 If you have downloaded the pre-built `StorageManager.exe` file:
 
-1.  **Locate the File:** Find `StorageManager.exe` in the downloaded package (usually inside the `dist` folder).
+1.  **Locate the File:** Find `StorageManager.exe` in the downloaded package (usually inside the `MAIN APP` folder).
 2.  **Run Directly:** Simply double-click on `StorageManager.exe`. No Python installation is needed.
 3.  Proceed to the **Step-by-Step Instructions** below.
 
@@ -130,7 +130,7 @@ Feel free to fork the repository, submit issues, or contribute improvements!
 
 اگر فایل اجرایی از پیش ساخته شده‌ی `StorageManager.exe` را دانلود کرده‌اید:
 
-1.  **مکان‌یابی فایل:** فایل `StorageManager.exe` را در بسته دانلود شده (معمولاً داخل پوشه‌ی `dist`) پیدا کنید.
+1.  **مکان‌یابی فایل:** فایل `StorageManager.exe` را در بسته دانلود شده (معمولاً داخل پوشه‌ی `MAIN APP`) پیدا کنید.
 2.  **اجرای مستقیم:** به سادگی روی `StorageManager.exe` دابل کلیک کنید. نیازی به نصب پایتون نیست.
 3.  به **دستورالعمل گام به گام** زیر مراجعه کنید.
 
