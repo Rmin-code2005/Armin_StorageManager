@@ -8,7 +8,7 @@ A powerful Python desktop utility built with Tkinter for automatically organizin
 
 ## ✨ Features
 
-* **Year-Based Sorting:** Files are automatically placed into folders labeled by their modification year (e.g., `Output/videos/2023`).
+* **Year-Based Sorting:** Files are automatically placed into folders labeled by their modification year (e.g., `Output/videos/2025`).
 * **Media Support:** Handles common extensions for Music (`.mp3`, `.flac`, etc.), Videos, and Images.
 * **Copy & Cut Modes:** Supports both copying files (keeping originals) and cutting/moving files (deleting originals).
 * **Progress Tracking:** Real-time progress bar and status updates during the transfer process.
@@ -22,10 +22,20 @@ A powerful Python desktop utility built with Tkinter for automatically organizin
 
 ### Prerequisites
 
-* **Python Version:** Python 3.8 is required for this project.
+* **Python Version:** Python 3.8 is required if running from source code.
 * **Dependencies:** The project relies on the libraries listed in `requirements.txt`.
 
 ### 🏃 How to Run the Application
+
+#### 1. Running from the Standalone Executable (Recommended)
+
+If you have downloaded the pre-built `StorageManager.exe` file:
+
+1.  **Locate the File:** Find `StorageManager.exe` in the downloaded package (usually inside the `dist` folder).
+2.  **Run Directly:** Simply double-click on `StorageManager.exe`. No Python installation is needed.
+3.  Proceed to the **Step-by-Step Instructions** below.
+
+#### 2. Running from Source Code
 
 1.  **Clone the Repository:**
     ```bash
@@ -34,7 +44,6 @@ A powerful Python desktop utility built with Tkinter for automatically organizin
     ```
 
 2.  **Install Dependencies:**
-    You can install the required packages using pip and the provided `requirements.txt` file:
     ```bash
     pip install -r requirements.txt
     ```
@@ -46,23 +55,23 @@ A powerful Python desktop utility built with Tkinter for automatically organizin
 
 ### 🖥️ Step-by-Step Instructions
 
-1.  **Launch the App:** Run `python main.py` to open the GUI.
+1.  **Launch the App:** Open the `StorageManager.exe` or run `python main.py` to open the GUI.
 2.  **Set Paths:** Use the **Browse** buttons to define the three essential paths:
     * **Music Path:** The source folder containing your music files.
     * **Videos and Photos Path:** The source folder containing your video and image files.
     * **Output Path:** The destination folder where the sorted files will be placed.
-3.  **Wait for Scanning:** The app will automatically start scanning the input folders. The status label on the left will change to "Ready" once done.
+3.  **Wait for Scanning:** The app will automatically start scanning. The status label on the left will change to "Ready" once done.
 4.  **View Summary:** The pie chart will update to visually summarize the total size of files found.
 5.  **Perform Action:**
     * Click **COPY** to duplicate the files to the output path (safe archive).
     * Click **CUT** to move the files to the output path (frees up space on the source).
-6.  **Progress:** The progress bar will track the transfer process. Once finished, the output folder will contain three subfolders (`music`, `videos`, `images`), each further sorted by year (e.g., `videos/2024`).
+6.  **Progress:** The progress bar will track the transfer process. Once finished, the output folder will contain three subfolders (`music`, `videos`, `images`), each further sorted by year (e.g., `videos/2025`).
 
 ---
 
 ## 📦 Building the Executable (Optional)
 
-If you wish to create a standalone executable for easy distribution, you can use PyInstaller:
+If you wish to re-create the standalone executable (for developers):
 
 1.  **Install PyInstaller:**
     ```bash
@@ -100,7 +109,7 @@ Feel free to fork the repository, submit issues, or contribute improvements!
 
 ## ✨ امکانات
 
-* **مرتب‌سازی بر اساس سال:** فایل‌ها به طور خودکار در پوشه‌هایی که بر اساس سال تغییرشان نامگذاری شده‌اند قرار می‌گیرند (به عنوان مثال، `Output/videos/2023`).
+* **مرتب‌سازی بر اساس سال:** فایل‌ها به طور خودکار در پوشه‌هایی که بر اساس سال تغییرشان نامگذاری شده‌اند قرار می‌گیرند (به عنوان مثال، `Output/videos/2025`).
 * **پشتیبانی از رسانه:** پشتیبانی از پسوندهای رایج موزیک، ویدیو و تصویر.
 * **حالت‌های کپی و کات:** پشتیبانی هم از کپی کردن فایل‌ها (نگه داشتن فایل اصلی) و هم از کات/منتقل کردن فایل‌ها (حذف فایل اصلی از منبع).
 * **ردیابی پیشرفت:** نوار پیشرفت در زمان واقعی و به‌روزرسانی وضعیت در طول فرآیند انتقال.
@@ -112,10 +121,20 @@ Feel free to fork the repository, submit issues, or contribute improvements!
 
 ### پیش‌نیازها
 
-* **نسخه پایتون:** برای این پروژه به پایتون نسخه 3.8 نیاز است.
+* **نسخه پایتون:** در صورت اجرای کد منبع، به پایتون نسخه 3.8 نیاز است.
 * **وابستگی‌ها:** پروژه به کتابخانه‌های لیست شده در فایل `requirements.txt` وابسته است.
 
 ### 🏃 نحوه‌ی اجرای برنامه
+
+#### ۱. اجرای مستقیم فایل اجرایی (EXE) (پیشنهادی)
+
+اگر فایل اجرایی از پیش ساخته شده‌ی `StorageManager.exe` را دانلود کرده‌اید:
+
+1.  **مکان‌یابی فایل:** فایل `StorageManager.exe` را در بسته دانلود شده (معمولاً داخل پوشه‌ی `dist`) پیدا کنید.
+2.  **اجرای مستقیم:** به سادگی روی `StorageManager.exe` دابل کلیک کنید. نیازی به نصب پایتون نیست.
+3.  به **دستورالعمل گام به گام** زیر مراجعه کنید.
+
+#### ۲. اجرای کد منبع (Source Code)
 
 1.  **کلون کردن مخزن (Repository):**
     ```bash
@@ -136,7 +155,7 @@ Feel free to fork the repository, submit issues, or contribute improvements!
 
 ### 🖥️ دستورالعمل گام به گام
 
-1.  **اجرای برنامه:** برای باز کردن رابط کاربری گرافیکی (GUI)، دستور `python main.py` را اجرا کنید.
+1.  **اجرای برنامه:** فایل `StorageManager.exe` را باز کرده یا دستور `python main.py` را اجرا کنید تا رابط کاربری گرافیکی (GUI) باز شود.
 2.  **تنظیم مسیرها:** از دکمه‌های **Browse** برای تعریف سه مسیر ضروری استفاده کنید:
     * **Music Path:** پوشه‌ی منبع حاوی فایل‌های موزیک.
     * **Videos and Photos Path:** پوشه‌ی منبع حاوی فایل‌های ویدیو و تصویر.
@@ -146,7 +165,7 @@ Feel free to fork the repository, submit issues, or contribute improvements!
 5.  **انجام عملیات:**
     * روی **COPY** کلیک کنید تا فایل‌ها به مسیر خروجی کپی شوند (بایگانی ایمن).
     * روی **CUT** کلیک کنید تا فایل‌ها به مسیر خروجی منتقل شوند (آزاد کردن فضا در منبع).
-6.  **پیشرفت:** نوار پیشرفت فرآیند انتقال را ردیابی می‌کند. پس از اتمام، پوشه‌ی خروجی شامل سه زیرپوشه (`music`, `videos`, `images`) خواهد بود که هر کدام بر اساس سال مرتب شده‌اند (به عنوان مثال، `videos/2024`).
+6.  **پیشرفت:** نوار پیشرفت فرآیند انتقال را ردیابی می‌کند. پس از اتمام، پوشه‌ی خروجی شامل سه زیرپوشه (`music`, `videos`, `images`) خواهد بود که هر کدام بر اساس سال مرتب شده‌اند (به عنوان مثال، `videos/2025`).
 
 ---
 
